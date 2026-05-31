@@ -1,0 +1,26 @@
+# Rapports generes
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Lab Docker
+lab/
+
+# Scripts de generation Word
+generate_*.py
+
+# Documents Word generes
+*.docx
+
+# Claude
+.claude/
+
+# IDE
+.vscode/
+.idea/

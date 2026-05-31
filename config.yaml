@@ -1,0 +1,17 @@
+llm:
+  provider: ollama
+  model: llama3.1
+  max_tokens: 4096
+  temperature: 0.2
+
+nvd:
+  api_base: "https://services.nvd.nist.gov/rest/json/cves/2.0"
+  api_key: ""
+  rate_limit_delay: 0.6
+  results_per_page: 5
+  min_cvss_score: 7.0
+
+output:
+  format: html
+  report_dir: ./reports
+  json_dir: ./data
