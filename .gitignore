@@ -15,8 +15,9 @@ lab/
 # Scripts de generation Word
 generate_*.py
 
-# Documents Word generes
+# Documents Word et PDF generes
 *.docx
+*.pdf
 
 # Claude
 .claude/
