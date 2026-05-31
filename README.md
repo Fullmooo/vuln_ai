@@ -20,7 +20,7 @@ ollama pull llama3.1
 ## Installation
 
 ```bash
-git clone <url-du-repo>
+git clone https://github.com/Fullmooo/vuln_ai
 cd vuln_ai
 pip install -r requirements.txt
 ```
